@@ -24,4 +24,4 @@ All **263 symbolic checks passed**, along with eight supporting Lean proofs.
 
 The Lean proofs cover coefficient identities and integral comparisons. Full formalization of analytic inversion, convergence and global horizon identification remains separate.
 
-Original paper reviewed: :codex-file-citation{path="/Users/thermostatic/Downloads/2611.23376v1.pdf" purpose="source"}
+Original paper reviewed: arXiv:2611.23376v1.

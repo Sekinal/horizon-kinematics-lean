@@ -39,4 +39,4 @@ All 1,604 extracted PDF curve vertices agree within 0.024 PDF points.
 
 Lean compilation passed without `sorry`. The checked proofs cover (5.14), the mathematical core of (5.17), and (5.22). Instantiating the abstract branch hypotheses with the explicit logarithmic NLED mass function remains separate formalization work.
 
-Original PDF checked against :codex-file-citation{path="/Users/thermostatic/Downloads/2611.23376v1.pdf" purpose="source"}.
+Original PDF checked against arXiv:2611.23376v1.
