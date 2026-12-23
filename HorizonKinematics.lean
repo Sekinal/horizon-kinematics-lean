@@ -5,3 +5,4 @@ import HorizonKinematics.NLEDBTZ
 import HorizonKinematics.EmissionChannels
 import HorizonKinematics.OuterCoalescence
 import HorizonKinematics.QuantumBTZ
+import HorizonKinematics.Future
